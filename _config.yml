@@ -1,0 +1,12 @@
+﻿# Defense in depth for GitHub Pages' standard Jekyll build.
+# These exclusions supplement .gitignore; they do not remove Git history.
+exclude:
+  - SUBMISSIONS
+  - '**/*.gform'
+  - '**/*.gsheet'
+  - server.py
+  - supersecretstuff.py
+  - .env
+  - .env.*
+  - __pycache__
+  - .venv

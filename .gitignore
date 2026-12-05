@@ -1,0 +1,20 @@
+﻿# Private student submissions and Google Drive document shortcuts.
+SUBMISSIONS/
+*.gform
+*.gsheet
+
+# Local helpers and private configuration.
+/supersecretstuff.py
+/server.py
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime and editor artifacts.
+__pycache__/
+*.py[cod]
+.venv/
+Thumbs.db
+.DS_Store
